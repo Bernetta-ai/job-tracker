@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T17:29:58.844Z",
-  "count": 14,
+  "updatedAt": "2026-12-20T20:38:24.937Z",
+  "count": 13,
   "jobs": [
     {
       "id": "remoteok-1139270",
@@ -184,20 +184,6 @@
       "status": "New",
       "notes": "",
       "firstSeenAt": "2026-12-08T20:39:35.212Z"
-    },
-    {
-      "id": "adzuna-5992354814",
-      "title": "Talent Acquisition",
-      "company": "Ajaib Crypto",
-      "location": "India",
-      "url": "https://www.adzuna.in/details/5992354814?utm_medium=api&utm_source=b49c532b",
-      "postedAt": "2026-12-06T18:41:28Z",
-      "source": "Adzuna",
-      "description": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C - the single largest funding round in Southeast Asia over the past four years - we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings. To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the M…",
-      "descriptionExtracted": false,
-      "status": "New",
-      "notes": "",
-      "firstSeenAt": "2026-12-06T18:58:26.118Z"
     }
   ]
 }
