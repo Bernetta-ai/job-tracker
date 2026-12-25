@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-25T00:15:23.155Z",
-  "count": 12,
+  "updatedAt": "2026-12-25T06:38:35.563Z",
+  "count": 13,
   "jobs": [
+    {
+      "id": "adzuna-6020363630",
+      "title": "US Recruiter",
+      "company": "Arohana Tech Solutions Private Limited",
+      "location": "India",
+      "url": "https://www.adzuna.in/details/6020363630?utm_medium=api&utm_source=b49c532b",
+      "postedAt": "2026-12-25T09:57:59Z",
+      "source": "Adzuna",
+      "description": "Company: Arohana Tech Solutions pvt ltd. Office Location: Whitefield, Bangalore Role: US IT Recruiter Shift: US Shift (7pm - 4pm India Time ) Mode - Remote Job Summary We are seeking a hands-on US Recruiter with strong communication skills and experience in direct client interaction. The ideal candidate will be responsible for managing the complete recruitment lifecycle for US positions (IT & Non-IT) and will work as an individual contributor without team management responsibilities. Key Responsibilities Handle end-to-end US recruitment for direct hiring requirements Work on W2 and 1099 hiring models, Sourcing USC & GCs Source, screen, and close candidates for US roles Directly interact with US clients to understand requirements, share profiles, and coordinate feedback Build strong candidate pipelines using non-portal sourcing strategies Maintain accurate recruitment data and follow up with candidates and clients Required Skills & Qualifications Proven experience as a US Recruiter Hands-on expertise in W2 and 1099 direct hiring Experience in hiring US Citizens, Green Card holders, and EAD candidates Excellent verbal and written communication skills Strong sourcing capabilities without relying on job portals such as Dice or Indeed Ability to work independently as an individual contributor Preferred Qualifications Experience working with US time zones and staffing models Ability to work independently and meet hiring targets Strong organizational and follow-up skills What We Offer • Competitive Salary & Benefits: including health insurance, • Huge sum of incentives, rewards, recognition • Growth Opportunities: Professional development and training resources. • Flexible Work Environment • Engaging Company Culture: Work in a dynamic and supportive environment with opportunities to make a direct impact. Why Join Arohana Tech We’re more than just a technology solution provider; we’re your strategic partner in success. Choose us for our unwavering commitment to innovation, a collaborative approach, and a relentless pursuit of excellence. Like the concept of \"Arohana,\" which signifies a rise upwards, we elevate your business, setting it on a trajectory of continuous growth and success, Focussed on – Fintech / e-commerce / Health tech & Gen AI as industry verticals • Embark on a journey with a forward-thinking and innovative IT technology company. • Competitive compensation package, featuring performance-based incentives. • A collaborative and inclusive work environment. • Access to ongoing professional development and training opportunities. • Prospects for career advancement within a rapidly expanding organization. • If you are a motivated and goal-oriented individual with a passion for technology, we cordially invite you to become a part of Arohana and contribute to shaping the future of IT consulting.",
+      "descriptionExtracted": true,
+      "extractionMethod": "readability",
+      "status": "New",
+      "notes": "",
+      "firstSeenAt": "2026-12-25T06:38:35.563Z"
+    },
     {
       "id": "adzuna-6018717813",
       "title": "Recruiter",
